@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: 'postgres:16-alpine'
+    container_name: financial-debt-analyzer-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-financial_debt_analyzer}
+      POSTGRES_USER: ${POSTGRES_USER:-myuser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mypassword}
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+volumes:
+  postgres_data:

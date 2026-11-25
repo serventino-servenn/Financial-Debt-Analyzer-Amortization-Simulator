@@ -42,7 +42,7 @@ public class Loan {
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal currentPrincipalBalance;
 
-    @DecimalMin(value = "0.0", inclusive = false)
+    @DecimalMin(value = "0.0")
     @Digits(integer = 3, fraction = 3)
     @Column(precision = 6, scale = 3)
     private BigDecimal annualInterestRate;

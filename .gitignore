@@ -1,6 +1,7 @@
 HELP.md
 target/
 .env
+docs/database/info.md
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
